@@ -49,6 +49,7 @@ h1 { max-width: 720px; margin-bottom: 24px; font-size: clamp(58px, 8vw, 100px); 
 .button-dark:hover { background: var(--green-dark); }
 .text-link { padding-block: 12px; font-size: 13px; font-weight: 700; }
 .hero-art { position: relative; width: min(100%, 440px); aspect-ratio: 1 / 1; justify-self: end; overflow: hidden; border-radius: 50%; background: #d8e2d2; }
+.hero-photo { position: absolute; z-index: 4; top: 50%; left: 50%; display: block; width: 180px; height: 180px; border: 5px solid var(--paper); border-radius: 12px; object-fit: fill; transform: translate(-50%, -50%); }
 .hero-art::before { position: absolute; top: 12%; left: 13%; width: 74%; height: 74%; border: 1px solid rgb(49 93 75 / 25%); border-radius: 50%; content: ""; }
 .art-orbit { position: absolute; z-index: 1; top: 50%; left: 50%; width: 103%; height: 39%; border: 1px solid rgb(49 93 75 / 45%); border-radius: 50%; transform: translate(-50%, -50%) rotate(-42deg); }
 .orbit-two { width: 94%; height: 50%; transform: translate(-50%, -50%) rotate(42deg); }
