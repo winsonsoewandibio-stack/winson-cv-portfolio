@@ -144,9 +144,7 @@ h1 { max-width: 720px; margin-bottom: 24px; font-size: clamp(58px, 8vw, 100px); 
 .contact .eyebrow { margin-bottom: 20px; color: var(--lime); }
 .contact h2 { margin-bottom: 30px; font-size: clamp(48px, 6vw, 72px); }
 .contact .serif-italic { color: var(--lime); }
-.button-light { background: var(--lime); color: var(--green-dark); }
-.button-light:hover { background: white; }
-.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 30px; margin-top: 31px; color: #d1d9cf; font-size: 11px; }
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 12px 30px; color: #d1d9cf; font-size: 11px; }
 .contact-links > span { flex-basis: 100%; color: #aab8ad; }
 .contact-links a:hover { color: var(--lime); }
 .site-footer { display: flex; min-height: 82px; align-items: center; justify-content: space-between; color: var(--muted); font-size: 10px; }
